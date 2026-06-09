@@ -1,0 +1,2 @@
+# agentscopeexample
+通过多智能体实现一个最小的协作的demo
